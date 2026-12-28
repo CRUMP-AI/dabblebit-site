@@ -88,14 +88,14 @@
     <ul>
       <li><strong>No analytics SDKs.</strong> We don't track how you use the app.</li>
       <li><strong>No advertising SDKs.</strong> There are no third-party ads in Dabblebit, and no behavioral advertising, ever.</li>
-      <li><strong>No location, contacts, photos, or device identifiers.</strong> The app never asks for them.</li>
+      <li><strong>No location, contacts, or photos.</strong> The app never asks for them. <strong>Device identifiers:</strong> Dabblebit does not request device identifiers, but its delivery providers may retain them in connection logs (see "What touches the network" below).</li>
     </ul>
 
     <h2>Deleting your account and data</h2>
     <p>You can delete your account right inside the app (Profile → Delete account). That deletes your account record from our servers, and removes the saved progress tied to your account from this device. If you played as a guest, your progress was never on our servers — it lives only on your device, and deleting the app wipes it. Deleting your account does not cancel a Dabblebit Plus subscription or erase your purchase history: subscriptions are managed and cancelled separately in your App Store or Google Play account settings, and purchase records stay with Apple or Google. Records we're legally required to keep (like purchase receipts handled by the app stores) are retained as required by law.</p>
 
     <h2>What touches the network</h2>
-    <p>The app downloads files from the internet in two cases. Files come from jsDelivr (the sign-in library and the code runners, via cdn.jsdelivr.net) and from Google Fonts (the app's typeface). Every download is a plain file request, but like any request on the internet it carries normal connection information — such as your IP address — that the service needs to send the file back. Your progress and the code you write are never transmitted.</p>
+    <p>The app downloads files from the internet in two cases. Files come from jsDelivr (the sign-in library and the code runners, via cdn.jsdelivr.net) and from Google Fonts (the app's typeface). Every download is a plain file request, but like any request on the internet it carries normal connection information — such as your IP address — that the service needs to send the file back. The code you write in write-and-run exercises runs on your device and is not transmitted to us. When you sign in, your learning progress is synced through our backend provider, Supabase. If you remain a guest, your learning progress stays on your device.</p>
     <ul>
       <li><strong>When the app starts,</strong> it downloads the sign-in library so it can check whether you're signed in. This happens even as a guest.</li>
       <li><strong>The first time you use a write-and-run exercise,</strong> it downloads the on-device code runner for that language — Python (Pyodide), TypeScript, or SQL (sql.js).</li>
